@@ -1,6 +1,6 @@
 # Treasure Hunt Game Client
 
-This repository contains a university project developed as part of the Software Engineering I course.
+This repository contains a university project developed as part of the Software Engineering I course at the University of Vienna during the Summer Semester 2025.
 
 The goal of this project was to implement a Java client for a treasure hunt strategy game.  
 The server and the communication protocol were provided as part of the course environment, so the main focus of my work was on the client side.
